@@ -130,7 +130,7 @@ Tourism-Management-System/
 | Admin | `admin` | `Test@123` |
 | User | `test@gmail.com` | `Test@123` |
 
-> ⚠️ These are demo credentials for local testing only. Change them immediately if you deploy anywhere public.
+> ⚠️ These are demo credentials for local testing. Change them immediately if you deploy anywhere public.
 
 ---
 
