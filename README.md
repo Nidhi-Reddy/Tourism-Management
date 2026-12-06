@@ -18,8 +18,6 @@ A full-featured web application for browsing, booking and managing tour packages
 - [Default Credentials](#-default-credentials)
 - [Database Schema](#-database-schema)
 - [Screenshots](#-screenshots)
-- [Security Notes](#-security-notes)
-- [Roadmap](#-roadmap)
 
 ---
 
@@ -163,28 +161,5 @@ Database name: `tms`
 | Admin Dashboard | Manage Bookings |
 |-----------------|-----------------|
 | ![Dashboard](screenshots/admin-dashboard.png) | ![Bookings](screenshots/manage-bookings.png) |
-
----
-
-## 🔒 Security Notes
-
-This project is intended for **learning and demonstration**. Before any production use, consider:
-
-- Passwords are hashed with **MD5**, which is insecure. Migrate to `password_hash()` / `password_verify()`.
-- Add **CSRF protection** to forms and validate/sanitize file uploads.
-- Move database credentials to environment variables or a config file excluded from Git.
-- Use a dedicated MySQL user (not `root`) with a strong password.
-- Serve over **HTTPS** and disable PHP error display in production.
-
----
-
-## 🗺️ Roadmap
-
-- [ ] Replace MD5 with bcrypt/Argon2 password hashing
-- [ ] Online payment gateway integration
-- [ ] Email notifications for bookings and enquiries
-- [ ] Search and filter packages by price, location and type
-- [ ] Reviews and ratings for packages
-- [ ] Responsive/mobile UI refresh
 
 ---
